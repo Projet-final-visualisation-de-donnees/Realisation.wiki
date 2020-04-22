@@ -10,6 +10,7 @@ Choix d’un sujet : notre groupe déjà constitué, nous avons commencé à ré
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/IMG1.jpg)
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img2.jpg)
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img3.jpg)
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img4.jpg)
 
 # Semaine du 10 au 17 Mars 2020 
 Après mure réflexion, nous avons porté notre choix sur l’énergie, plus précisément **la production et la consommation d’électricité dans la zone CEDEAO** puisque les données détaillées et relatives à ce sujet sont disponibles au niveau de UNdata qui fournit des données statistiques provenant du système des Nations Unies.
@@ -27,5 +28,5 @@ Il a été convenu que c’est ces interrogations qui feront l’objet de visual
 * ###  Préparation et nettoyage des données 
 * ### Nouvelles esquisses de visualisation
 Après avoir élaborer une série de questions qui nous semblent pertinentes pour évaluer la situation énergétique au sein de l’espace CEDEAO, il reste à présent de voir la représentation graphique la plus adaptée pour chaque interrogation.   
-** Quels sont les pays de la CEDEAO où l’on produit le plus d’électricité ?**
- **Quelles sont les grandes années de production d’électricité à travers la CEDEAO ?**
+ * ** Quels sont les pays de la CEDEAO où l’on produit le plus d’électricité ?**
+ * **Quelles sont les grandes années de production d’électricité à travers la CEDEAO ?**
