@@ -26,8 +26,28 @@ Il a été convenu que c’est ces interrogations qui feront l’objet de visual
  # Semaine du 17 au 27 Mars 2020
 * ### Recherches des données 
 * ###  Préparation et nettoyage des données 
+Sources des données: http://data.un.org/Explorer.aspx?d=EDATA&f=cmID%3aEL
+Consommation: http://data.un.org/Data.aspx?d=EDATA&f=cmID%3aEL%3btrID%3a12
+Production: http://data.un.org/Data.aspx?d=EDATA&f=cmID%3aEL%3btrID%3a019
+
 * ### Nouvelles esquisses de visualisation
 Après avoir élaborer une série de questions qui nous semblent pertinentes pour évaluer la situation énergétique au sein de l’espace CEDEAO, il reste à présent de voir la représentation graphique la plus adaptée pour chaque interrogation.   
- * ** Quels sont les pays de la CEDEAO où l’on produit le plus d’électricité ?**
+ * **Quels sont les pays de la CEDEAO où l’on produit le plus d’électricité ?**
  * **Quelles sont les grandes années de production d’électricité à travers la CEDEAO ?**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img5.jpg)
+
+*  **Quels sont les pays de la CEDEAO où l’on consomme le plus d’électricité ?**
+*  **Quelles sont les grandes années de consommation d’électricité à travers la CEDEAO ?**
+*  **Corrélation entre la production et la consommation d’électricité**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img6.jpg)
+
+# Du 6 au 14 Avril 2020
+* Création du repository github
+* Réalisation du graphique des pays de la CEDEAO où l’on produit le plus d’électricité
+* Réalisation du graphique des grandes années de production d’électricité à travers la CEDEAO 
+* Réalisation du graphique des grandes années de consommation d’électricité à travers la CEDEAO
+* Réalisation du graphique des pays de la CEDEAO où l’on consomme le plus d’électricité
+
+# Du 15 au 22 Avril 2020
+* Réalisation du site web
+* Déploiement
