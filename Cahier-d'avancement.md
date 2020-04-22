@@ -30,3 +30,4 @@ Il a été convenu que c’est ces interrogations qui feront l’objet de visual
 Après avoir élaborer une série de questions qui nous semblent pertinentes pour évaluer la situation énergétique au sein de l’espace CEDEAO, il reste à présent de voir la représentation graphique la plus adaptée pour chaque interrogation.   
  * ** Quels sont les pays de la CEDEAO où l’on produit le plus d’électricité ?**
  * **Quelles sont les grandes années de production d’électricité à travers la CEDEAO ?**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img5.jpg)
