@@ -8,4 +8,4 @@ Choix d’un sujet : notre groupe déjà constitué, nous avons commencé à ré
 # 06 Mars 2020
 ## 	Premières esquisses de Visualisation suivant le sujet sujet portant sur l'évolution des secteurs d’activités économiques :
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/IMG1.jpg)
- 
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img2.jpg)
