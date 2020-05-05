@@ -42,14 +42,27 @@ Après avoir élaborer une série de questions qui nous semblent pertinentes pou
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/img6.jpg)
 
 # Du 6 au 14 Avril 2020
-* Création du repository github
-* Réalisation du graphique des pays de la CEDEAO où l’on produit le plus d’électricité
+* **Création du repository github**
+* **Réalisation du graphique des pays de la CEDEAO où l’on produit le plus d’électricité**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q1.JPG)
-* Réalisation du graphique des grandes années de production d’électricité à travers la CEDEAO 
-* Réalisation du graphique des grandes années de consommation d’électricité à travers la CEDEAO
-* Réalisation du graphique des pays de la CEDEAO où l’on consomme le plus d’électricité
 
+* **Réalisation du graphique des grandes années de production d’électricité à travers la CEDEAO** 
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q2.JPG)
+
+* **Réalisation du graphique des pays de la CEDEAO où l’on consomme le plus d’électricité**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q3.JPG)
+
+* **Réalisation du graphique des grandes années de consommation d’électricité à travers la CEDEAO**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q4.JPG)
 
 # Du 15 au 22 Avril 2020
-* Réalisation du site web
-* Déploiement
+*** Réalisation du site web**
+*** Déploiement**
+
+# Du 27 Avril au 05 Mai 2020
+* **Revue du design du site web**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/accueil.JPG)
+
+* **Rendre responsif les graphiques**
+* **Rédaction d'article**
+* **Redéploiement**
