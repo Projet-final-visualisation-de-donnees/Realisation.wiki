@@ -56,10 +56,12 @@ Après avoir élaborer une série de questions qui nous semblent pertinentes pou
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q4.JPG)
 
 # Du 15 au 22 Avril 2020
-*** Réalisation du site web**
-*** Déploiement**
+* **Réalisation du site web**
+* **Déploiement**
 
 # Du 27 Avril au 05 Mai 2020
+### Après le déploiement du site web nous avons reçu des observations de la part de nos professeurs portant sur la rédaction d'un article et l'amélioration du site web. De ce fait nous avons effectué quelques tâches supplémentaires que voici:
+
 * **Revue du design du site web**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/accueil.JPG)
 
