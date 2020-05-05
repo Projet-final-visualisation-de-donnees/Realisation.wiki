@@ -44,9 +44,11 @@ Après avoir élaborer une série de questions qui nous semblent pertinentes pou
 # Du 6 au 14 Avril 2020
 * Création du repository github
 * Réalisation du graphique des pays de la CEDEAO où l’on produit le plus d’électricité
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/q1.JPG)
 * Réalisation du graphique des grandes années de production d’électricité à travers la CEDEAO 
 * Réalisation du graphique des grandes années de consommation d’électricité à travers la CEDEAO
 * Réalisation du graphique des pays de la CEDEAO où l’on consomme le plus d’électricité
+
 
 # Du 15 au 22 Avril 2020
 * Réalisation du site web
