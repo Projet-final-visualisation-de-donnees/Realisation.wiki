@@ -88,7 +88,7 @@ De ce fait nous avons refait les travaux suivants:
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/rapport.JPG)
 
 * **la comparaison entre la production et la consommation totale par années**
-![](![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture4.JPG))
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture4.JPG)
 
 **2. Changement du design du site**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture3.JPG)
