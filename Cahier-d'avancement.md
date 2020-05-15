@@ -68,3 +68,16 @@ Après avoir élaborer une série de questions qui nous semblent pertinentes pou
 * **Rendre responsif les graphiques**
 * **Rédaction d'article**
 * **Redéploiement**
+# Du 06 au 15 Mai 2020
+### Après le redéploiement du site nous avons encore reçu des critiques de nos professeurs qui ont jugé insuffisantes les représentations de données et nous ont demandé d'améliorer celles-ci.
+De ce fait nous avons refait les travaux suivants:
+
+**1. Changement complète des visualisations en choisissant de représenter :**
+* la consommation/production par année et par pays
+* la consommation/production totale par pays
+* la consommation/production totale par années
+* la comparaison entre la production et la consommation totale par pays
+* la comparaison entre la production et la consommation totale par années
+
+**2. Changement du design du site**
+
