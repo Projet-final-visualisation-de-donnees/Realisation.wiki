@@ -73,6 +73,7 @@ Après avoir élaborer une série de questions qui nous semblent pertinentes pou
 De ce fait nous avons refait les travaux suivants:
 
 **1. Changement complète des visualisations en choisissant de représenter :**
+![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/IMG_20200509_110122.jpg)
 * la consommation/production par année et par pays
 * la consommation/production totale par pays
 * la consommation/production totale par années
