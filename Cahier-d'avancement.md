@@ -74,15 +74,21 @@ De ce fait nous avons refait les travaux suivants:
 
 **1. Changement complète des visualisations en choisissant de représenter :**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/IMG_20200509_110122.jpg)
-* la consommation/production par année et par pays
+
+ * **la consommation/production par année et par pays**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture.JPG)
-* la consommation/production totale par pays
+
+* **la consommation/production totale par pays**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture1.JPG)
-* la consommation/production totale par années
+
+* **la consommation/production totale par années**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture2.JPG)
-* la comparaison entre la production et la consommation totale par pays
+
+* **la comparaison entre la production et la consommation totale par pays**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/rapport.JPG)
-* la comparaison entre la production et la consommation totale par années
+
+* **la comparaison entre la production et la consommation totale par années**
+![](![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture4.JPG))
 
 **2. Changement du design du site**
 ![](https://github.com/Projet-final-visualisation-de-donnees/Realisation/blob/master/Images/Capture3.JPG)
